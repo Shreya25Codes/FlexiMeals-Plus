@@ -1,0 +1,987 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FlexiMeals+ | Eat Better. Spend Smarter.</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header class="navbar">
+
+        <div class="container nav-container">
+
+            <a href="#home" class="logo">
+                flexi<span>meals</span><sup>+</sup>
+            </a>
+
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#plans">Meal Plans</a>
+                <a href="#meals">Choose Meals</a>
+                <a href="#queueless">QueueLess</a>
+                <a href="#how-it-works">How it works</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#wallet" class="wallet-nav">
+                    <i class="fa-solid fa-wallet"></i>
+                    My Wallet
+                </a>
+
+                <a href="#plans" class="btn btn-primary nav-btn">
+                    Get Started <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- HERO SECTION -->
+
+        <section class="hero" id="home">
+
+            <div class="container hero-grid">
+
+                <div class="hero-content">
+
+                    <div class="eyebrow">
+                        <span class="eyebrow-dot"></span>
+                        MADE FOR CAMPUS LIFE
+                    </div>
+
+                    <h1>
+                        Good food.<br>
+                        Better plans.<br>
+                        <span>Zero hassle.</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        Your meals, your schedule, your budget.
+                        Get flexible meal subscriptions and skip
+                        the daily food-ordering struggle.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#plans" class="btn btn-primary">
+                            Explore meal plans
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                        <a href="#how-it-works" class="btn btn-outline">
+                            See how it works
+                            <i class="fa-solid fa-play"></i>
+                        </a>
+                    </div>
+
+                    <div class="hero-trust">
+
+                        <div class="trust-item">
+                            <i class="fa-solid fa-wallet"></i>
+                            <span>Budget friendly</span>
+                        </div>
+
+                        <div class="trust-item">
+                            <i class="fa-solid fa-clock"></i>
+                            <span>Time saving</span>
+                        </div>
+
+                        <div class="trust-item">
+                            <i class="fa-solid fa-utensils"></i>
+                            <span>More food choices</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="hero-visual">
+
+                    <div class="hero-image-card">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=1000"
+                            alt="Healthy meal bowl"
+                        >
+
+                        <div class="image-tag">
+                            <i class="fa-solid fa-leaf"></i>
+                            Made for you
+                        </div>
+
+                    </div>
+
+                    <div class="floating-card floating-card-top">
+                        <div class="floating-icon">
+                            <i class="fa-solid fa-calendar-check"></i>
+                        </div>
+
+                        <div>
+                            <strong>Flexible meals</strong>
+                            <small>Your schedule, your choice</small>
+                        </div>
+                    </div>
+
+                    <div class="floating-card floating-card-bottom">
+                        <div class="floating-icon orange-icon">
+                            <i class="fa-solid fa-wallet"></i>
+                        </div>
+
+                        <div>
+                            <strong>5 meal credits</strong>
+                            <small>One simple starter plan</small>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FEATURES STRIP -->
+
+        <section class="features-strip">
+
+            <div class="container features-grid">
+
+                <div class="feature-item">
+                    <i class="fa-solid fa-calendar-days"></i>
+                    <div>
+                        <strong>Flexible plans</strong>
+                        <span>Built around your routine</span>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <i class="fa-solid fa-indian-rupee-sign"></i>
+                    <div>
+                        <strong>Student budget</strong>
+                        <span>Spend smarter on food</span>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <i class="fa-solid fa-bowl-food"></i>
+                    <div>
+                        <strong>More choices</strong>
+                        <span>Meals beyond your mess</span>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <i class="fa-solid fa-bolt"></i>
+                    <div>
+                        <strong>QueueLess</strong>
+                        <span>Convenient pickup slots</span>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- MEAL PLANS -->
+
+        <section class="section plans-section" id="plans">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div class="eyebrow">SIMPLE PLANS. SMARTER EATING.</div>
+
+                    <h2>Your food routine,<br><span>made flexible.</span></h2>
+
+                    <p>
+                        Start with a simple meal wallet.
+                        Choose meals according to your preferences.
+                    </p>
+
+                </div>
+
+
+                <div class="plan-card">
+
+                    <div class="plan-info">
+
+                        <div class="plan-label">
+                            STARTER PLAN
+                        </div>
+
+                        <h3>Flexi Starter</h3>
+
+                        <p>
+                            Your first step towards flexible campus meals.
+                        </p>
+
+                        <div class="plan-price">
+                            <strong>05</strong>
+                            <span>meal credits</span>
+                        </div>
+
+                        <ul class="plan-benefits">
+
+                            <li>
+                                <i class="fa-solid fa-check"></i>
+                                Choose from available meal options
+                            </li>
+
+                            <li>
+                                <i class="fa-solid fa-check"></i>
+                                Select your food preference
+                            </li>
+
+                            <li>
+                                <i class="fa-solid fa-check"></i>
+                                Manage your meal wallet
+                            </li>
+
+                            <li>
+                                <i class="fa-solid fa-check"></i>
+                                Convenient pickup slots
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+
+                    <div class="plan-form">
+
+                        <h4>Set your food preference</h4>
+
+                        <p>Choose what you prefer to eat.</p>
+
+                        <div class="preference-options">
+
+                            <label class="preference-option">
+                                <input
+                                    type="radio"
+                                    name="preference"
+                                    value="Veg"
+                                    checked
+                                >
+
+                                <span>
+                                    <i class="fa-solid fa-leaf"></i>
+                                    Veg
+                                </span>
+                            </label>
+
+                            <label class="preference-option">
+                                <input
+                                    type="radio"
+                                    name="preference"
+                                    value="Non-Veg"
+                                >
+
+                                <span>
+                                    <i class="fa-solid fa-drumstick-bite"></i>
+                                    Non-Veg
+                                </span>
+                            </label>
+
+                            <label class="preference-option">
+                                <input
+                                    type="radio"
+                                    name="preference"
+                                    value="Both"
+                                >
+
+                                <span>
+                                    <i class="fa-solid fa-utensils"></i>
+                                    Both
+                                </span>
+                            </label>
+
+                        </div>
+
+                        <button class="btn btn-primary full-btn" id="activatePlan">
+                            Activate Demo Plan
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+
+                        <p class="form-note">
+                            <i class="fa-solid fa-circle-info"></i>
+                            Prototype activation. No payment is collected.
+                        </p>
+
+                        <div id="planMessage" class="message-box"></div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- WALLET SECTION -->
+
+        <section class="section wallet-section" id="wallet">
+
+            <div class="container">
+
+                <div class="section-heading left-heading">
+
+                    <div class="eyebrow">YOUR MEAL DASHBOARD</div>
+
+                    <h2>One wallet.<br><span>More control.</span></h2>
+
+                    <p>
+                        Keep track of your meal plan and booking activity
+                        from one simple place.
+                    </p>
+
+                </div>
+
+
+                <div class="wallet-card">
+
+                    <div class="wallet-top">
+
+                        <div>
+                            <span class="wallet-overline">CURRENT PLAN</span>
+                            <h3 id="walletPlan">No active plan</h3>
+                        </div>
+
+                        <div class="wallet-status" id="walletStatus">
+                            Not activated
+                        </div>
+
+                    </div>
+
+
+                    <div class="wallet-balance">
+
+                        <div>
+                            <span>Remaining meal credits</span>
+                            <h2 id="walletCredits">0 <small>/ 5</small></h2>
+                        </div>
+
+                        <div class="wallet-symbol">
+                            <i class="fa-solid fa-wallet"></i>
+                        </div>
+
+                    </div>
+
+
+                    <div class="wallet-progress-track">
+                        <div class="wallet-progress" id="walletProgress"></div>
+                    </div>
+
+
+                    <div class="wallet-bottom">
+
+                        <div>
+                            <span>Food preference</span>
+                            <strong id="walletPreference">Not selected</strong>
+                        </div>
+
+                        <div>
+                            <span>Plan type</span>
+                            <strong>Flexi Starter</strong>
+                        </div>
+
+                    </div>
+
+                    <div id="walletMessage" class="message-box"></div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CHOOSE MEALS -->
+
+        <section class="section meals-section" id="meals">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div class="eyebrow">YOUR MEAL. YOUR CHOICE.</div>
+
+                    <h2>Good food is<br><span>always a good idea.</span></h2>
+
+                    <p>
+                        Explore available meals and select what you
+                        feel like eating today.
+                    </p>
+
+                </div>
+
+
+                <div class="meal-grid">
+
+                    <!-- MEAL 1 -->
+
+                    <div class="meal-card">
+
+                        <div class="meal-image">
+                            <img
+                                src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=700"
+                                alt="Fresh vegetable bowl"
+                            >
+
+                            <span class="meal-tag veg-tag">VEG</span>
+                        </div>
+
+                        <div class="meal-content">
+
+                            <div class="meal-title-row">
+                                <h3>Fresh Veg Bowl</h3>
+                                <strong>₹99</strong>
+                            </div>
+
+                            <p>
+                                Fresh vegetables with a balanced,
+                                wholesome combination.
+                            </p>
+
+                            <div class="meal-details">
+                                <span><i class="fa-solid fa-leaf"></i> Fresh</span>
+                                <span><i class="fa-solid fa-heart"></i> Light</span>
+                            </div>
+
+                            <button
+                                class="btn btn-outline meal-select-btn"
+                                data-meal="Fresh Veg Bowl"
+                                data-type="Veg"
+                            >
+                                Select Meal
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- MEAL 2 -->
+
+                    <div class="meal-card">
+
+                        <div class="meal-image">
+                            <img
+                                src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=700"
+                                alt="Healthy rice bowl"
+                            >
+
+                            <span class="meal-tag veg-tag">VEG</span>
+                        </div>
+
+                        <div class="meal-content">
+
+                            <div class="meal-title-row">
+                                <h3>Healthy Rice Bowl</h3>
+                                <strong>₹109</strong>
+                            </div>
+
+                            <p>
+                                A satisfying rice bowl with vegetables
+                                and delicious flavours.
+                            </p>
+
+                            <div class="meal-details">
+                                <span><i class="fa-solid fa-leaf"></i> Veg</span>
+                                <span><i class="fa-solid fa-bowl-food"></i> Filling</span>
+                            </div>
+
+                            <button
+                                class="btn btn-outline meal-select-btn"
+                                data-meal="Healthy Rice Bowl"
+                                data-type="Veg"
+                            >
+                                Select Meal
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- MEAL 3 -->
+
+                    <div class="meal-card">
+
+                        <div class="meal-image">
+                            <img
+                                src="https://images.unsplash.com/photo-1547592180-85f173990554?w=700"
+                                alt="Chicken rice bowl"
+                            >
+
+                            <span class="meal-tag nonveg-tag">NON-VEG</span>
+                        </div>
+
+                        <div class="meal-content">
+
+                            <div class="meal-title-row">
+                                <h3>Chicken Rice Bowl</h3>
+                                <strong>₹139</strong>
+                            </div>
+
+                            <p>
+                                A flavourful chicken and rice meal
+                                for a satisfying lunch.
+                            </p>
+
+                            <div class="meal-details">
+                                <span><i class="fa-solid fa-drumstick-bite"></i> Protein</span>
+                                <span><i class="fa-solid fa-fire"></i> Filling</span>
+                            </div>
+
+                            <button
+                                class="btn btn-outline meal-select-btn"
+                                data-meal="Chicken Rice Bowl"
+                                data-type="Non-Veg"
+                            >
+                                Select Meal
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- MEAL 4 -->
+
+                    <div class="meal-card">
+
+                        <div class="meal-image">
+                            <img
+                                src="https://images.unsplash.com/photo-1532550907401-a500c9a57435?w=700"
+                                alt="Grilled chicken meal"
+                            >
+
+                            <span class="meal-tag nonveg-tag">NON-VEG</span>
+                        </div>
+
+                        <div class="meal-content">
+
+                            <div class="meal-title-row">
+                                <h3>Grilled Chicken Meal</h3>
+                                <strong>₹159</strong>
+                            </div>
+
+                            <p>
+                                Grilled chicken served with a
+                                delicious meal combination.
+                            </p>
+
+                            <div class="meal-details">
+                                <span><i class="fa-solid fa-drumstick-bite"></i> Protein</span>
+                                <span><i class="fa-solid fa-utensils"></i> Balanced</span>
+                            </div>
+
+                            <button
+                                class="btn btn-outline meal-select-btn"
+                                data-meal="Grilled Chicken Meal"
+                                data-type="Non-Veg"
+                            >
+                                Select Meal
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div id="mealMessage" class="message-box"></div>
+
+            </div>
+
+        </section>
+
+
+        <!-- QUEUELESS -->
+
+        <section class="section queueless-section" id="queueless">
+
+            <div class="container queueless-grid">
+
+                <div class="queueless-content">
+
+                    <div class="eyebrow">LESS WAITING. MORE LIVING.</div>
+
+                    <h2>
+                        Skip the queue.<br>
+                        <span>Keep your time.</span>
+                    </h2>
+
+                    <p>
+                        College breaks are short. Choose a pickup slot
+                        that fits your schedule and make your meal
+                        pickup more convenient.
+                    </p>
+
+                    <div class="queue-features">
+
+                        <div>
+                            <i class="fa-solid fa-clock"></i>
+                            <span>Choose a pickup time</span>
+                        </div>
+
+                        <div>
+                            <i class="fa-solid fa-ticket"></i>
+                            <span>Get a booking confirmation</span>
+                        </div>
+
+                        <div>
+                            <i class="fa-solid fa-mobile-screen"></i>
+                            <span>View your booking details</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="booking-card">
+
+                    <div class="booking-header">
+                        <div>
+                            <span class="booking-overline">QUICK PICKUP</span>
+                            <h3>Book your meal</h3>
+                        </div>
+
+                        <div class="booking-icon">
+                            <i class="fa-solid fa-bag-shopping"></i>
+                        </div>
+                    </div>
+
+
+                    <div class="selected-meal-box">
+
+                        <span>SELECTED MEAL</span>
+
+                        <h4 id="selectedMealName">No meal selected</h4>
+
+                        <p id="selectedMealType">
+                            Choose a meal from the menu above.
+                        </p>
+
+                    </div>
+
+
+                    <label for="pickupTime">Choose pickup slot</label>
+
+                    <select id="pickupTime" class="pickup-select">
+
+                        <option value="">Select a time slot</option>
+
+                        <option value="12:00 PM - 12:30 PM">
+                            12:00 PM - 12:30 PM
+                        </option>
+
+                        <option value="12:30 PM - 1:00 PM">
+                            12:30 PM - 1:00 PM
+                        </option>
+
+                        <option value="1:00 PM - 1:30 PM">
+                            1:00 PM - 1:30 PM
+                        </option>
+
+                        <option value="1:30 PM - 2:00 PM">
+                            1:30 PM - 2:00 PM
+                        </option>
+
+                        <option value="2:00 PM - 2:30 PM">
+                            2:00 PM - 2:30 PM
+                        </option>
+
+                    </select>
+
+
+                    <button class="btn btn-primary full-btn" id="confirmBooking">
+                        Confirm Pickup
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+
+
+                    <div id="bookingMessage" class="message-box"></div>
+
+
+                    <div class="booking-confirmation" id="bookingConfirmation">
+
+                        <div class="confirmation-icon">
+                            <i class="fa-solid fa-circle-check"></i>
+                        </div>
+
+                        <h3>Pickup Confirmed!</h3>
+
+                        <p>Your booking details are ready.</p>
+
+                        <div class="confirmation-details">
+
+                            <div>
+                                <span>Booking ID</span>
+                                <strong id="confirmationId">-</strong>
+                            </div>
+
+                            <div>
+                                <span>Meal</span>
+                                <strong id="confirmationMeal">-</strong>
+                            </div>
+
+                            <div>
+                                <span>Pickup slot</span>
+                                <strong id="confirmationTime">-</strong>
+                            </div>
+
+                        </div>
+
+                        <button class="btn btn-outline full-btn" id="newBooking">
+                            New Booking
+                        </button>
+
+                    </div>
+
+
+                    <div class="booking-actions">
+
+                        <button id="skipBooking" class="text-action">
+                            <i class="fa-solid fa-forward"></i>
+                            Skip booking
+                        </button>
+
+                        <button id="swapBooking" class="text-action">
+                            <i class="fa-solid fa-arrows-rotate"></i>
+                            Swap meal
+                        </button>
+
+                    </div>
+
+
+                    <div id="swapBox" class="swap-box">
+
+                        <label for="swapMeal">Choose replacement meal</label>
+
+                        <select id="swapMeal" class="pickup-select">
+                            <option value="">Select replacement meal</option>
+
+                            <option value="Fresh Veg Bowl|Veg">
+                                Fresh Veg Bowl
+                            </option>
+
+                            <option value="Healthy Rice Bowl|Veg">
+                                Healthy Rice Bowl
+                            </option>
+
+                            <option value="Chicken Rice Bowl|Non-Veg">
+                                Chicken Rice Bowl
+                            </option>
+
+                            <option value="Grilled Chicken Meal|Non-Veg">
+                                Grilled Chicken Meal
+                            </option>
+                        </select>
+
+                        <button class="btn btn-primary full-btn" id="confirmSwap">
+                            Confirm Swap
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- HOW IT WORKS -->
+
+        <section class="section how-section" id="how-it-works">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div class="eyebrow">THREE SIMPLE STEPS</div>
+
+                    <h2>Eating smarter is<br><span>that simple.</span></h2>
+
+                    <p>
+                        From plan activation to convenient meal pickup,
+                        everything stays simple.
+                    </p>
+
+                </div>
+
+
+                <div class="steps-grid">
+
+                    <div class="step-card">
+
+                        <div class="step-number">01</div>
+
+                        <div class="step-icon">
+                            <i class="fa-solid fa-clipboard-list"></i>
+                        </div>
+
+                        <h3>Choose your plan</h3>
+
+                        <p>
+                            Activate your starter plan and select
+                            your food preference.
+                        </p>
+
+                    </div>
+
+
+                    <div class="step-card">
+
+                        <div class="step-number">02</div>
+
+                        <div class="step-icon">
+                            <i class="fa-solid fa-bowl-food"></i>
+                        </div>
+
+                        <h3>Pick your meal</h3>
+
+                        <p>
+                            Explore meal options and select
+                            what you want to eat.
+                        </p>
+
+                    </div>
+
+
+                    <div class="step-card">
+
+                        <div class="step-number">03</div>
+
+                        <div class="step-icon">
+                            <i class="fa-solid fa-bag-shopping"></i>
+                        </div>
+
+                        <h3>Collect your meal</h3>
+
+                        <p>
+                            Choose a pickup slot and view
+                            your booking confirmation.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FINAL CTA -->
+
+        <section class="cta-section">
+
+            <div class="container cta-content">
+
+                <div class="eyebrow">YOUR CAMPUS. YOUR FOOD. YOUR FLEXIBILITY.</div>
+
+                <h2>
+                    Make every meal<br>
+                    <span>work for you.</span>
+                </h2>
+
+                <p>
+                    Less food stress. More control over your routine.
+                </p>
+
+                <a href="#plans" class="btn btn-light">
+                    Get Started
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <div class="footer-brand">
+
+                <a href="#home" class="logo">
+                    flexi<span>meals</span><sup>+</sup>
+                </a>
+
+                <p>
+                    Flexible campus meals designed around
+                    student life.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <a href="#home">Home</a>
+                <a href="#plans">Meal Plans</a>
+                <a href="#meals">Choose Meals</a>
+                <a href="#queueless">QueueLess</a>
+
+            </div>
+
+
+            <div class="footer-bottom">
+                <p>© 2026 FlexiMeals+. Prototype concept for Swiggy Food for Thought 2.0.</p>
+                <p>Eat Better. Spend Smarter.</p>
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- DEMO DISCLAIMER -->
+
+    <div class="demo-disclaimer">
+        <i class="fa-solid fa-circle-info"></i>
+        Demo prototype: booking, swap and skip are simulated.
+        No real food order or payment is placed.
+    </div>
+
+
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+
+</body>
+</html>
